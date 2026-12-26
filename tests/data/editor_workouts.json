@@ -1,0 +1,406 @@
+{
+  "schema": 4,
+  "tonight": {
+    "exercise_set": "Full body, 30 min",
+    "stretch_set": "Everyday"
+  },
+  "pools": {
+    "exercises": [
+      {
+        "name": "Bird dog, 10 each side",
+        "time": "2:30"
+      },
+      {
+        "name": "Calf raises, 20 reps",
+        "time": "2:00"
+      },
+      {
+        "name": "Cool down, walk slowly",
+        "time": "2:00"
+      },
+      {
+        "name": "Dead bug, 10 each side",
+        "time": "2:30"
+      },
+      {
+        "name": "Glute bridges, 15 reps",
+        "time": "3:00"
+      },
+      {
+        "name": "Jumping jacks",
+        "time": "1:00"
+      },
+      {
+        "name": "March in place",
+        "time": "3:00"
+      },
+      {
+        "name": "Plank, 30 seconds",
+        "time": "2:00"
+      },
+      {
+        "name": "Reverse lunges, 10 each leg",
+        "time": "4:00",
+        "exercise_time": "1:15"
+      },
+      {
+        "name": "Shake out your arms and legs",
+        "time": "0:30"
+      },
+      {
+        "name": "Side plank, left side",
+        "time": "1:30"
+      },
+      {
+        "name": "Side plank, right side",
+        "time": "1:30"
+      },
+      {
+        "name": "Slow push-ups, 3 sets of 8",
+        "time": "4:00",
+        "exercise_time": "2:00"
+      },
+      {
+        "name": "Split squats, left leg",
+        "time": "3:00"
+      },
+      {
+        "name": "Split squats, right leg",
+        "time": "3:00"
+      },
+      {
+        "name": "Squats, 15 reps",
+        "time": "3:00"
+      },
+      {
+        "name": "Step-ups on a stair, 10 each leg",
+        "time": "4:00",
+        "exercise_time": "1:30"
+      },
+      {
+        "name": "Superman hold, 20 seconds",
+        "time": "2:00"
+      },
+      {
+        "name": "Wall sit, 40 seconds",
+        "time": "2:30"
+      },
+      {
+        "name": "Well done, you are finished",
+        "time": "0:20"
+      }
+    ],
+    "stretches": [
+      {
+        "name": "Shoulder rolls",
+        "time": "0:30",
+        "effort": 1
+      },
+      {
+        "name": "Cat-cow",
+        "time": "0:45",
+        "effort": 1
+      },
+      {
+        "name": "Child's pose",
+        "time": "1:00",
+        "effort": 1
+      },
+      {
+        "name": "Chest stretch in a doorway",
+        "time": "1:00"
+      },
+      {
+        "name": "Hamstring stretch, left leg",
+        "time": "1:00"
+      },
+      {
+        "name": "Hamstring stretch, right leg",
+        "time": "1:00"
+      },
+      {
+        "name": "Hip flexor stretch, left side",
+        "time": "1:00"
+      },
+      {
+        "name": "Hip flexor stretch, right side",
+        "time": "1:00"
+      },
+      {
+        "name": "Quad stretch, left leg",
+        "time": "0:45"
+      },
+      {
+        "name": "Quad stretch, right leg",
+        "time": "0:45"
+      },
+      {
+        "name": "Calf stretch, left leg",
+        "time": "0:45"
+      },
+      {
+        "name": "Calf stretch, right leg",
+        "time": "0:45"
+      },
+      {
+        "name": "Deep squat hold",
+        "time": "0:45",
+        "effort": 3
+      }
+    ]
+  },
+  "exercise_sets": [
+    {
+      "name": "Core",
+      "rows": [
+        {
+          "name": "March in place",
+          "time": "2:00"
+        },
+        {
+          "name": "Bird dog, 10 each side"
+        },
+        {
+          "name": "Dead bug, 10 each side"
+        },
+        {
+          "name": "Plank, 30 seconds"
+        },
+        {
+          "name": "Side plank, left side"
+        },
+        {
+          "name": "Side plank, right side"
+        },
+        {
+          "name": "Superman hold, 20 seconds"
+        }
+      ]
+    },
+    {
+      "name": "Legs",
+      "rows": [
+        {
+          "name": "March in place",
+          "time": "4:00",
+          "no_stretch_after": true
+        },
+        {
+          "name": "Squats, 15 reps"
+        },
+        {
+          "name": "Glute bridges, 15 reps"
+        },
+        {
+          "name": "Calf raises, 20 reps"
+        },
+        {
+          "name": "Split squats, left leg",
+          "time": "2:00"
+        },
+        {
+          "name": "Split squats, right leg"
+        },
+        {
+          "name": "Wall sit, 40 seconds"
+        },
+        {
+          "name": "Step-ups on a stair, 10 each leg"
+        },
+        {
+          "name": "Cool down, walk slowly"
+        }
+      ]
+    },
+    {
+      "name": "Full body, 30 min",
+      "rows": [
+        {
+          "name": "March in place"
+        },
+        {
+          "name": "Jumping jacks"
+        },
+        {
+          "name": "Shake out your arms and legs"
+        },
+        {
+          "name": "Squats, 15 reps"
+        },
+        {
+          "name": "Slow push-ups, 3 sets of 8"
+        },
+        {
+          "name": "Reverse lunges, 10 each leg"
+        },
+        {
+          "name": "Glute bridges, 15 reps"
+        },
+        {
+          "name": "Plank, 30 seconds",
+          "time": "2:30"
+        },
+        {
+          "name": "Calf raises, 20 reps"
+        },
+        {
+          "name": "Superman hold, 20 seconds"
+        },
+        {
+          "name": "Step-ups on a stair, 10 each leg"
+        },
+        {
+          "name": "Well done, you are finished"
+        }
+      ]
+    },
+    {
+      "name": "Full body, 1 hour",
+      "rows": [
+        {
+          "name": "March in place",
+          "time": "5:00"
+        },
+        {
+          "name": "Jumping jacks"
+        },
+        {
+          "name": "Shake out your arms and legs"
+        },
+        {
+          "name": "Squats, 15 reps",
+          "time": "4:00"
+        },
+        {
+          "name": "Slow push-ups, 3 sets of 8",
+          "time": "5:00"
+        },
+        {
+          "name": "Reverse lunges, 10 each leg",
+          "time": "5:00"
+        },
+        {
+          "name": "Plank, 30 seconds"
+        },
+        {
+          "name": "Glute bridges, 15 reps",
+          "time": "4:00"
+        },
+        {
+          "name": "Superman hold, 20 seconds"
+        },
+        {
+          "name": "Squats, 15 reps",
+          "time": "4:00"
+        },
+        {
+          "name": "Slow push-ups, 3 sets of 8",
+          "time": "5:00"
+        },
+        {
+          "name": "Reverse lunges, 10 each leg"
+        },
+        {
+          "name": "Side plank, left side"
+        },
+        {
+          "name": "Side plank, right side"
+        },
+        {
+          "name": "Step-ups on a stair, 10 each leg",
+          "time": "5:00"
+        },
+        {
+          "name": "Wall sit, 40 seconds"
+        },
+        {
+          "name": "Calf raises, 20 reps"
+        },
+        {
+          "name": "Bird dog, 10 each side"
+        },
+        {
+          "name": "Cool down, walk slowly"
+        },
+        {
+          "name": "Well done, you are finished"
+        }
+      ]
+    }
+  ],
+  "stretch_sets": [
+    {
+      "name": "Everyday",
+      "rows": [
+        {
+          "name": "Shoulder rolls",
+          "frequency": 6
+        },
+        {
+          "name": "Arm circles, [forwards // backwards]",
+          "time": "0:30",
+          "frequency": 3,
+          "effort": 1
+        },
+        {
+          "name": "Cat-cow",
+          "frequency": 1.5
+        },
+        {
+          "name": "Hamstring stretch, [left leg && right leg]",
+          "frequency": 2
+        },
+        {
+          "name": "Chest stretch in a doorway",
+          "frequency": 1.5
+        },
+        {
+          "name": "Look slowly over your [left && right] shoulder",
+          "time": "0:20",
+          "frequency": 2,
+          "effort": 1
+        },
+        {
+          "name": "Calf stretch, [left leg && right leg]",
+          "frequency": 1
+        },
+        {
+          "name": "Child's pose",
+          "time": "0:45"
+        }
+      ]
+    },
+    {
+      "name": "Legs and hips",
+      "rows": [
+        {
+          "name": "Hip flexor stretch, left side",
+          "time": "1:30",
+          "frequency": 1.5
+        },
+        {
+          "name": "Hip flexor stretch, right side",
+          "time": "1:30",
+          "frequency": 1.5
+        },
+        {
+          "name": "Hamstring stretch, left leg",
+          "frequency": 1
+        },
+        {
+          "name": "Hamstring stretch, right leg",
+          "frequency": 1
+        },
+        {
+          "name": "Quad stretch, [left leg && right leg]",
+          "frequency": 1
+        },
+        {
+          "name": "Deep squat hold",
+          "frequency": 0.5,
+          "effort": 3
+        }
+      ]
+    }
+  ]
+}

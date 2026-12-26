@@ -1,0 +1,60 @@
+# The user's own files: workouts, settings and training log.
+/user/
+
+# The same kinds of files anywhere else they may lie. Only the two examples in
+# examples/ are tracked.
+/*.json
+/*.xlsx
+/examples/settings*.json
+/examples/*.settings*.json
+/examples/*.backup-*.json
+*BACKUP*.xlsx
+*.bak
+*.db
+*.db-*
+*.sqlite*
+
+# Settings for one machine.
+.env
+.env.local
+!.env.example
+
+# Output and temporary files.
+last_*.log
+*.tmp
+*.tmp.*
+~$*.xlsx
+
+# Only the picture in the README is tracked.
+/images/*
+!/images/basement.jpg
+
+# Python.
+__pycache__/
+*.py[cod]
+*.pkl
+*.egg-info/
+build/
+dist/
+.venv/
+venv/
+env/
+.pytest_cache/
+.ruff_cache/
+.mypy_cache/
+.coverage
+coverage.xml
+htmlcov/
+
+# Editors and Windows.
+.idea/
+.vscode/
+*.code-workspace
+Thumbs.db
+
+# Other local tools and notes.
+/CLAUDE.md
+/.claude/
+/.data/
+/autosprint/
+.localonly/

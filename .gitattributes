@@ -1,0 +1,4 @@
+# Windows needs CRLF line ends in the files you double-click.
+*.bat text eol=crlf
+*.vbs text eol=crlf
+*.ps1 text eol=crlf

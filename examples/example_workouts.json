@@ -1,0 +1,420 @@
+{
+  "schema": 4,
+  "tonight": {
+    "exercise_set": "Legs",
+    "stretch_set": "Whole body"
+  },
+  "pools": {
+    "exercises": [
+      {
+        "name": "Change into training clothes and put on training music",
+        "time": "4:00",
+        "exercise_time": "4:00"
+      },
+      {
+        "name": "Pause",
+        "time": "1:10",
+        "exercise_time": "0:10"
+      },
+      {
+        "name": "Find yoga mat",
+        "time": "0:15",
+        "exercise_time": "0:15"
+      },
+      {
+        "name": "Squats",
+        "time": "0:20",
+        "exercise_time": "0:20"
+      },
+      {
+        "name": "Sit-ups",
+        "time": "0:20",
+        "exercise_time": "0:20"
+      },
+      {
+        "name": "Calf raises",
+        "time": "0:20",
+        "exercise_time": "0:20"
+      },
+      {
+        "name": "Lunges",
+        "time": "0:20",
+        "exercise_time": "0:20"
+      },
+      {
+        "name": "Hip lifts",
+        "time": "0:20",
+        "exercise_time": "0:20"
+      },
+      {
+        "name": "Push-ups from the knees",
+        "time": "0:20",
+        "exercise_time": "0:20"
+      },
+      {
+        "name": "Push-ups against a wall",
+        "time": "0:20",
+        "exercise_time": "0:20"
+      },
+      {
+        "name": "Arm circles",
+        "time": "0:20",
+        "exercise_time": "0:20"
+      },
+      {
+        "name": "Plank from the knees",
+        "time": "0:20",
+        "exercise_time": "0:20"
+      },
+      {
+        "name": "Arm and leg lifts on all fours",
+        "time": "0:20",
+        "exercise_time": "0:20"
+      },
+      {
+        "name": "Stand on left leg",
+        "time": "0:20",
+        "exercise_time": "0:20"
+      },
+      {
+        "name": "Stand on right leg",
+        "time": "0:20",
+        "exercise_time": "0:20"
+      }
+    ],
+    "stretches": [
+      {
+        "name": "Rotate knees clockwise",
+        "time": "0:15",
+        "effort": 3
+      },
+      {
+        "name": "Rotate knees anti-clockwise",
+        "time": "0:15",
+        "effort": 3
+      },
+      {
+        "name": "Rotate left shoulder",
+        "time": "0:15",
+        "effort": 3
+      },
+      {
+        "name": "Rotate right shoulder",
+        "time": "0:15",
+        "effort": 3
+      },
+      {
+        "name": "Shoulder rolls",
+        "time": "0:45"
+      },
+      {
+        "name": "Chest stretch in a doorway",
+        "time": "0:45"
+      },
+      {
+        "name": "Calf stretch against a wall, left leg",
+        "time": "0:30"
+      },
+      {
+        "name": "Calf stretch against a wall, right leg",
+        "time": "0:30"
+      },
+      {
+        "name": "Front of the thigh, hold a chair, left leg",
+        "time": "0:30"
+      },
+      {
+        "name": "Front of the thigh, hold a chair, right leg",
+        "time": "0:30"
+      },
+      {
+        "name": "Back of the thigh, sitting on a chair, left leg",
+        "time": "0:30"
+      },
+      {
+        "name": "Back of the thigh, sitting on a chair, right leg",
+        "time": "0:30"
+      }
+    ]
+  },
+  "exercise_sets": [
+    {
+      "name": "Legs",
+      "rows": [
+        {
+          "name": "Change into training clothes and put on training music",
+          "no_stretch_after": true
+        },
+        {
+          "name": "Squats"
+        },
+        {
+          "name": "Pause",
+          "time": "0:20",
+          "no_stretch_after": true
+        },
+        {
+          "name": "Find yoga mat"
+        },
+        {
+          "name": "Sit-ups"
+        },
+        {
+          "name": "Pause"
+        },
+        {
+          "name": "Squats"
+        },
+        {
+          "name": "Pause"
+        },
+        {
+          "name": "Calf raises"
+        },
+        {
+          "name": "Pause"
+        },
+        {
+          "name": "Lunges"
+        },
+        {
+          "name": "Pause"
+        },
+        {
+          "name": "Hip lifts"
+        },
+        {
+          "name": "Pause"
+        },
+        {
+          "name": "Squats"
+        },
+        {
+          "name": "Pause"
+        },
+        {
+          "name": "Calf raises"
+        },
+        {
+          "name": "Pause"
+        },
+        {
+          "name": "Lunges"
+        },
+        {
+          "name": "Pause"
+        },
+        {
+          "name": "Hip lifts",
+          "no_stretch_after": true
+        }
+      ]
+    },
+    {
+      "name": "Upper body",
+      "rows": [
+        {
+          "name": "Change into training clothes and put on training music",
+          "no_stretch_after": true
+        },
+        {
+          "name": "Squats"
+        },
+        {
+          "name": "Pause",
+          "time": "0:20",
+          "no_stretch_after": true
+        },
+        {
+          "name": "Find yoga mat"
+        },
+        {
+          "name": "Sit-ups"
+        },
+        {
+          "name": "Pause"
+        },
+        {
+          "name": "Push-ups from the knees"
+        },
+        {
+          "name": "Pause"
+        },
+        {
+          "name": "Arm circles"
+        },
+        {
+          "name": "Pause"
+        },
+        {
+          "name": "Plank from the knees"
+        },
+        {
+          "name": "Pause"
+        },
+        {
+          "name": "Push-ups against a wall"
+        },
+        {
+          "name": "Pause"
+        },
+        {
+          "name": "Push-ups from the knees"
+        },
+        {
+          "name": "Pause"
+        },
+        {
+          "name": "Arm circles"
+        },
+        {
+          "name": "Pause"
+        },
+        {
+          "name": "Plank from the knees"
+        },
+        {
+          "name": "Pause"
+        },
+        {
+          "name": "Push-ups against a wall",
+          "no_stretch_after": true
+        }
+      ]
+    },
+    {
+      "name": "Core and balance",
+      "rows": [
+        {
+          "name": "Change into training clothes and put on training music",
+          "no_stretch_after": true
+        },
+        {
+          "name": "Squats"
+        },
+        {
+          "name": "Pause",
+          "time": "0:20",
+          "no_stretch_after": true
+        },
+        {
+          "name": "Find yoga mat"
+        },
+        {
+          "name": "Sit-ups"
+        },
+        {
+          "name": "Pause"
+        },
+        {
+          "name": "Hip lifts"
+        },
+        {
+          "name": "Pause"
+        },
+        {
+          "name": "Arm and leg lifts on all fours"
+        },
+        {
+          "name": "Pause"
+        },
+        {
+          "name": "Plank from the knees"
+        },
+        {
+          "name": "Pause"
+        },
+        {
+          "name": "Stand on left leg"
+        },
+        {
+          "name": "Stand on right leg"
+        },
+        {
+          "name": "Pause"
+        },
+        {
+          "name": "Hip lifts"
+        },
+        {
+          "name": "Pause"
+        },
+        {
+          "name": "Arm and leg lifts on all fours"
+        },
+        {
+          "name": "Pause"
+        },
+        {
+          "name": "Plank from the knees"
+        },
+        {
+          "name": "Pause"
+        },
+        {
+          "name": "Stand on left leg"
+        },
+        {
+          "name": "Stand on right leg",
+          "no_stretch_after": true
+        }
+      ]
+    }
+  ],
+  "stretch_sets": [
+    {
+      "name": "Whole body",
+      "rows": [
+        {
+          "name": "Rotate knees [clockwise && anti-clockwise]",
+          "frequency": 6,
+          "effort": 3
+        },
+        {
+          "name": "Rotate [left && right] shoulder",
+          "frequency": 6,
+          "effort": 3
+        },
+        {
+          "name": "Shoulder rolls",
+          "frequency": 4
+        },
+        {
+          "name": "Chest stretch in a doorway",
+          "frequency": 4
+        },
+        {
+          "name": "Calf stretch against a wall, [left leg && right leg]",
+          "frequency": 4
+        },
+        {
+          "name": "Front of the thigh, hold a chair, [left leg && right leg]",
+          "frequency": 4
+        },
+        {
+          "name": "Back of the thigh, sitting on a chair, [left leg && right leg]",
+          "frequency": 4
+        },
+        {
+          "name": "Reach for the ceiling // Shake out your arms",
+          "time": "0:20",
+          "effort": 1
+        }
+      ]
+    },
+    {
+      "name": "Leg stretches",
+      "rows": [
+        {
+          "name": "Calf stretch against a wall, [left leg && right leg]"
+        },
+        {
+          "name": "Front of the thigh, hold a chair, [left leg && right leg]"
+        },
+        {
+          "name": "Back of the thigh, sitting on a chair, [left leg && right leg]"
+        }
+      ]
+    }
+  ]
+}
