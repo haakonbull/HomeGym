@@ -19,6 +19,7 @@ from __future__ import annotations
 import math
 from typing import Protocol
 
+from .installed_voices import plain_name, voice_tokens
 from .settings import Settings
 
 
@@ -135,7 +136,9 @@ def _match_voice(wanted: str, voices: list[tuple[str, str]]) -> str | None:
 
     Matched forgivingly — surrounding whitespace and letter case ignored — on
     the voice name first, then on the id, so ``.env`` can name a voice the way a
-    person reads it. ``None`` signals the caller to keep the machine default.
+    person reads it. Last comes the name with or without «Desktop»: Windows' own
+    pages say «Microsoft Zira» of the voice listed as «Microsoft Zira Desktop».
+    ``None`` signals the caller to keep the machine default.
     """
     target = wanted.strip().casefold()
     for name, voice_id in voices:
@@ -146,6 +149,10 @@ def _match_voice(wanted: str, voices: list[tuple[str, str]]) -> str | None:
             return voice_id
     for name, voice_id in voices:
         if voice_id is not None and voice_id.strip().casefold() == target:
+            return voice_id
+    plain = plain_name(wanted)
+    for name, voice_id in voices:
+        if plain and (plain_name(name) + " - ").startswith(plain + " - "):
             return voice_id
     return None
 
@@ -186,17 +193,28 @@ class SapiEngine:
     def __init__(self) -> None:
         import win32com.client
 
-        self._voice = win32com.client.Dispatch("SAPI.SpVoice")
+        self._dispatch = win32com.client.Dispatch
+        self._voice = self._dispatch("SAPI.SpVoice")
+        if not self._has_voice():
+            # Windows has no voice of its own to speak with when the older
+            # list is empty: then the first of the newer speaks.
+            for _name, token in self._tokens()[:1]:
+                self._voice.Voice = token
 
-    def _tokens(self) -> list:
-        tokens = self._voice.GetVoices()
-        return [tokens.Item(i) for i in range(tokens.Count)]
+    def _has_voice(self) -> bool:
+        try:
+            return self._voice.Voice is not None
+        except Exception:  # noqa: BLE001 (any COM failure means: none)
+            return False
+
+    def _tokens(self) -> list[tuple[str, object]]:
+        return voice_tokens(self._voice, self._dispatch)
 
     def voices(self) -> list[tuple[str, str]]:
-        return [(token.GetDescription(), token.Id) for token in self._tokens()]
+        return [(name, token.Id) for name, token in self._tokens()]
 
     def set_voice(self, voice_id: str) -> None:
-        for token in self._tokens():
+        for _name, token in self._tokens():
             if token.Id == voice_id:
                 self._voice.Voice = token
                 return

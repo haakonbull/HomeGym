@@ -615,7 +615,8 @@ By default the program names no voice and uses whatever voice Windows itself
 considers the default, so it speaks on any PC without setup. To use a different
 voice, pick it under the gear in the editor, where **Hear it** plays it, or set
 `VOICE` in `.env` to the **name of the voice as that list has it**: the whole name,
-or the part before the `" - "`, such as `Microsoft Zira Desktop`. Its id works too.
+or the part before the `" - "`, such as `Microsoft Zira Desktop`. `Microsoft Zira`, as
+Windows' own pages have it, works as well, and so does the voice's id.
 Capital letters and spaces around the name do not matter. When the name is not
 found, the PC's own voice speaks instead. The program says so when you press
 **Hear it**, and in the black window of a session; a session started from the
@@ -629,22 +630,34 @@ workout**, and the page says why. With no window, a message box says it too.
   `Microsoft David Desktop` (male) and `Microsoft Zira Desktop` (female), or only
   one of them, and that is no fault. The list under the gear shows the ones the
   program can use.
-- **A voice you add in Windows may not show in the program.** Windows keeps two
-  lists of voices, and the program reads only the older one. The voices Mark
-  (English) and Jon (Norwegian), for example, have been seen only in the newer. A
-  voice that is not in the list under the gear cannot be used.
-- **To add a voice** in Windows and see whether it shows (the names of the menus
-  differ a little between versions of Windows):
+- **A voice you add in Windows shows in the program too.** Windows keeps two
+  lists of voices, and the program reads both. Mark (English) and Jon
+  (Norwegian), for example, have been seen only in the newer one. A voice that is
+  in both shows once, under its name in the older list.
+- **A voice speaks its own language.** Jon is Norwegian, and what he makes of
+  English names is for you to hear: press **Hear it** before you choose.
+- **To add a voice** in Windows (the names of the menus differ a little between
+  versions of Windows):
   1. Open **Settings → Time & language → Language & region** and add a language
      that has the text-to-speech icon.
   2. Press **Next**, tick **Text-to-speech**, and press **Install**.
-  3. Close the editor and start it again, since it reads the voices only once.
-     If the new voice is in the list under the gear, pick it and press **Hear
-     it**.
+  3. Stop HomeGym with the **✕** at the top right of the editor, and open the
+     editor again: it reads the voices only once, and closing the tab is not
+     enough.
+  4. Pick the new voice in the list under the gear, and press **Hear it**. When
+     a voice is listed but cannot speak, the page says so: pick another.
 
   On Windows 11 this needs no administrator. [Microsoft's own
   page](https://support.microsoft.com/en-us/topic/4c83a8d8-7486-42f7-8e46-2b0fdf753130)
   has the steps too.
+- **When a voice you installed does not show** under the gear:
+  1. Stop HomeGym with the **✕** and open the editor again, as above.
+  2. Look in Windows, under **Settings → Time & language → Speech**, whether the
+     voice is among the installed ones. A language can be there without its voice:
+     then add **Text-to-speech** to it, as above.
+  3. If Windows has it and the program does not, restart the PC and look again.
+  4. If it still does not show, it is one the program cannot use, such as the
+     «natural» voices of Windows' Narrator. Pick one from the list.
 - **Not supported:** cloud/online neural voices (for example the Azure
   `en-US-*Neural` voices). They cost money and need a network connection, which
   breaks the offline and free-only constraints, so they are deliberately not an

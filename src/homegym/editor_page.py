@@ -1732,7 +1732,7 @@ function advancedToggle() {
 const SETTINGS_FIELDS = [
   { group: "Speech" },
   { key: "voice", env: "VOICE", label: "Voice", kind: "text", blank: "the PC's own voice",
-    note: "Which voice says the names. Blank is the PC's own default voice; so is a name that is not found on the PC that runs the session. Add more in Windows: Settings, Time & language, Language & region. A new voice may not show here: Windows has two lists, and this is the older." },
+    note: "Which voice says the names. Blank is the PC's own default voice; so is a name that is not found on the PC that runs the session. Add more in Windows: Settings, Time & language, Language & region. A new voice does not show? Stop HomeGym with the ✕ and open the editor again. If that does not help, see «Choosing a voice» in docs/manual.md." },
   { key: "speech_rate", env: "SPEECH_RATE", label: "Speech rate", kind: "count", unit: "words a minute",
     note: "How fast names are spoken." },
   { group: "Defaults" },
@@ -1750,11 +1750,18 @@ function settingBad(item, value) {
   return false;
 }
 // The installed voice a written name means, as a session matches it: the
-// whole name, or the part before « - », letter case aside.
+// whole name, or the part before « - », letter case aside. Last, with or
+// without «Desktop», which Windows' own pages leave out.
+const plainVoice = (name) => {
+  const [voice, ...rest] = name.trim().toLowerCase().split(/\s+/).join(" ").split(" - ");
+  return [voice.replace(/ desktop$/, ""), ...rest].join(" - ");
+};
 function voiceMatch(written) {
   const target = String(written).trim().toLowerCase();
   const names = voiceNames || [];
-  return names.find((n) => n.trim().toLowerCase() === target) ?? names.find((n) => n.trim().toLowerCase().startsWith(target + " - ")) ?? null;
+  const plain = plainVoice(target);
+  return names.find((n) => n.trim().toLowerCase() === target) ?? names.find((n) => n.trim().toLowerCase().startsWith(target + " - "))
+    ?? names.find((n) => (plainVoice(n) + " - ").startsWith(plain + " - ")) ?? null;
 }
 async function loadVoices() {
   if (voiceNames !== undefined) return;
